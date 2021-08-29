@@ -1,0 +1,14 @@
+# List of Commands - v1.0
+- /wp help - View a list of helpful commands.
+- /wp tame - Tame an entity.
+- /wp list - List tamed pets.
+- /wp select - Select a pet by interaction. (if rightClickToSelect is disabled)
+- /wp select (petName) - Select a pet by name.
+- /wp info - View selected pet info.
+- /wp rename (newName) - Rename selected pet.
+- /wp stay - Make selected pet stay.
+- /wp wander - Make selected pet wander.
+- /wp follow - Make selected pet follow you.
+- /wp call - Call selected pet to come to you.
+- /wp locate - Locate your selected pet.
+- /wp config - View or set config options.
