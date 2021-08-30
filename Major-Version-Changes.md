@@ -1,0 +1,23 @@
+# Major Version Changes
+- 0.1 - Initial Build
+- 0.2 - Pet Class
+- 0.3 - Taming
+- 0.4 - Selecting, Renaming & Information
+- 0.5 - Staying & Wandering
+- 0.6 - Listing & Better Selection
+- 0.7 - Help Command
+- 0.8 - Call Command
+- 0.9 - Set Free Command
+- 0.10 - Persistence
+- 0.11 - Cancelling
+- 0.12 - Locate Command
+- 0.13 - Better Taming
+- 0.14 - Entity Configurations - Passive Mobs
+- 0.15 - Entity Configurations - Neutral Mobs
+- 0.16 - Entity Configurations - Hostile & Boss Mobs
+- 0.17 - Damage, Effects and Death Handler
+- 0.18 - Config.yml & Permissions
+- 0.19 - Pet Limit
+- 0.20 - Better Naming
+- 0.21 - Version Mismatch Handling & bStats
+- 1.0 - Follow Command, Config Command, More Config Options & Many Improvements
