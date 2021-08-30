@@ -1,10 +1,8 @@
 # Wild Pets Wiki
-## Description
-Wild Pets is an open source minecraft plugin that allows players to tame any entity in the game so long as their configuration is enabled. To tame an entity, type "/wp tame" and right click the entity.
-
-Currently the plugin allows you to list, rename, call, and locate your pets. You can also command your pets to stay or wander and you can also set them free.
-
-Pets are protected from most types of damage and are persistent, meaning they won't despawn.
+Useful Links For Server Owners and Players
+[What is Medieval Factions?](https://github.com/dmccoystephenson/Wild-Pets/wiki/What-is-this%3F)
+User Guide (coming soon)
+[List of Commands](https://github.com/dmccoystephenson/Wild-Pets/wiki/Commands)
 
 ## Project Planning
 - [Known Bugs](https://github.com/dmccoystephenson/Wild-Pets/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
