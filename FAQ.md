@@ -1,4 +1,4 @@
-# FAQ
+# Frequently Asked Questions
 ## How do I tame an entity?
 Type /wp tame and right click the entity you want to tame.
 
