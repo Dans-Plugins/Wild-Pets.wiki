@@ -43,5 +43,4 @@ When tamed, an entity is set to persist. Pets shouldn't despawn.
 Pets are protected from most forms of damage.
 
 # Is something missing?
-If you have a suggestion for something that needs to be added to the FAQ, please contact me on Discord:
-DanTheTechMan#3438
+If you have a suggestion for something that needs to be added to the FAQ, please contact me on Discord. My tag is DanTheTechMan#3438.
