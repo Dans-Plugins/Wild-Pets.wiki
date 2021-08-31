@@ -34,5 +34,6 @@ Pets are protected from most forms of damage.
 
 ***
 
+# Is something missing?
 If you have a suggestion for something that needs to be added to the guide, please contact me on Discord:
 DanTheTechMan#3438
