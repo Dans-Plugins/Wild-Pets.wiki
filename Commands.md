@@ -1,4 +1,4 @@
-# List of Commands - v1.0
+# List of Commands
 - /wp help - View a list of helpful commands.
 - /wp tame - Tame an entity.
 - /wp list - List tamed pets.
@@ -11,4 +11,5 @@
 - /wp follow - Make selected pet follow you.
 - /wp call - Call selected pet to come to you.
 - /wp locate - Locate your selected pet.
+- /wp setfree - Set your pet free.
 - /wp config - View or set config options.
