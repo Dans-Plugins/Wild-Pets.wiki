@@ -1,8 +1,9 @@
-# List of Commands
+## List of Commands
 - /wp help - View a list of helpful commands.
 - /wp tame - Tame an entity.
+- /wp setfree - Set your selected pet free.
 - /wp list - List tamed pets.
-- /wp select - Select a pet by interaction. (if rightClickToSelect is disabled)
+- /wp select - Select a pet by interaction.
 - /wp select (petName) - Select a pet by name.
 - /wp info - View selected pet info.
 - /wp rename (newName) - Rename selected pet.
@@ -11,5 +12,10 @@
 - /wp follow - Make selected pet follow you.
 - /wp call - Call selected pet to come to you.
 - /wp locate - Locate your selected pet.
-- /wp setfree - Set your pet free.
+- /wp lock - Lock your pet.
+- /wp unlock - Unock your pet.
+- /wp checkaccess - Check who has access to your pet.
+- /wp grantaccess - Grant someone access to your pet.
+- /wp revokeaccess - Revoke access for someone to your pet.
+- /wp gather - Gather your pets in one place.
 - /wp config - View or set config options.
