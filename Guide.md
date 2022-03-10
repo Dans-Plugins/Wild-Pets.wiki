@@ -9,13 +9,10 @@ You can select a pet by name by typing "/wp select (petName)". If the config opt
 You can rename your pet by typing /wp rename (new name).
 
 ## Movement States
-There are three movement states: Wandering, Staying and Following.
+There are two movement states: Wandering and Following.
 
 ### Wandering
 In this state, the pet will wander around.
-
-### Staying
-In this state, the pet will be teleported to a location repeatedly.
 
 ### Following
 In this state, the pet will be teleported to its owner each time its owner enters a new chunk.
