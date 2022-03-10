@@ -7,7 +7,6 @@
 - /wp select (petName) - Select a pet by name.
 - /wp info - View selected pet info.
 - /wp rename (newName) - Rename selected pet.
-- /wp stay - Make selected pet stay.
 - /wp wander - Make selected pet wander.
 - /wp follow - Make selected pet follow you.
 - /wp call - Call selected pet to come to you.
